@@ -1,4 +1,4 @@
-black==24.10.0
+black==26.10.1
 cfgv==3.4.0
 clang-format==19.1.7
 click==8.1.8
